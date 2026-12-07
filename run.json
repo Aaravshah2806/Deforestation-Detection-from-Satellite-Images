@@ -1,0 +1,24 @@
+{
+  "aoi": "pilot-aoi.geojson",
+  "acquisitions": [
+    {
+      "provider": "<catalog name>",
+      "collection": "<Sentinel-2 L2A collection ID>",
+      "scene_id": "<earlier catalog item ID>",
+      "acquired_at": "2024-01-03T04:30:00Z"
+    },
+    {
+      "provider": "<catalog name>",
+      "collection": "<Sentinel-2 L2A collection ID>",
+      "scene_id": "<later catalog item ID>",
+      "acquired_at": "2024-02-02T04:30:00Z"
+    }
+  ],
+  "checkpoint": {
+    "path": "weights/forest-unet.pt",
+    "architecture": "U-Net",
+    "model_id": "<stable model name and version>",
+    "source": "<publisher and release reference, or training run ID>",
+    "sha256": "<64 hexadecimal characters>"
+  }
+}
